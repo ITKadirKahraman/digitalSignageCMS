@@ -34,6 +34,7 @@ function renderScreen3() {
     getSalate(menu.salate);
     getDrinks(menu.getraenke);
     getSaucen(menu.saucen);
+    getAllergene(menu.allergene);
     renderOtherSectionImages();
 }
 

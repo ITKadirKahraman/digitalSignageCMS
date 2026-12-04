@@ -93,6 +93,16 @@
   line-height: 1.2;
 }
 
+.ingredients {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 0.2rem 0;
+  font-size: 0.68rem;
+  line-height: 1.2;
+}
+
 /* Name mit gepunkteter Linie bis zum Preis */
 .category__item > span:first-child {
   flex: 1;

@@ -5,6 +5,7 @@
 :root {
   /* Schriftgröße der Gerichte: hier bei Bedarf anpassen */
   --item-size: 1.3rem;
+  --item-size_allergen: 0.7rem;
 }
 
 html {

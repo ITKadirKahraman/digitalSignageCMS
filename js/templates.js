@@ -10,9 +10,11 @@ function getPizza(category) {
                 </div>
             </div>
             <ul class="category__items">
+                <span>Alle Pizzen werden mit Tomatensauce und Käse belegt.</span>
                 ${category.items.map(item => `
                     <li class="category__item">
                         <span>${item.name}</span>
+                        <span class="ingredients">${item.ingredients}</span>
                         <div class="category__item__prices">
                             <span>${item.prices[0]}</span>
                             <span>${item.prices[1]}</span>
@@ -38,6 +40,7 @@ function getPizzabroetchen(category) {
                 ${category.items.map(item => `
                     <li class="category__item">
                         <span>${item.name}</span>
+                        <span class="ingredients">${item.ingredients}</span>
                         <div class="category__item__prices">
                             <span>${item.prices[0]}</span>
                         </div>
@@ -62,6 +65,7 @@ function getPizzastange(category) {
                 ${category.items.map(item => `
                     <li class="category__item">
                         <span>${item.name}</span>
+                        <span class="ingredients">${item.ingredients}</span>
                         <div class="category__item__prices">
                             <span>${item.prices[0]}</span>
                         </div>
@@ -83,6 +87,7 @@ function getUeberbackene(category) {
                 ${category.items.map(item => `
                     <li class="category__item">
                         <span>${item.name}</span>
+                        <span class="ingredients">${item.ingredients}</span>
                         <div class="category__item__prices">
                             <span>${item.prices[0]}</span>
                         </div>
