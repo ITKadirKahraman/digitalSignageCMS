@@ -3,30 +3,30 @@ const menu = {
         title: "Pizza",
         sizes: ["24 cm", "30 cm"],
         items: [
-            {name: "P1 Margherita",ingredients:"", prices: ["7,00€", "8,50€"]},
-            {name: "P2 Salami", ingredients:"Salami", prices: ["8,50€", "10,00€"]},
-            {name: "P3 Funghi", ingredients:"Champignons", prices: ["8,50€", "10,00€"]},
-            {name: "P4 Cipolla", ingredients:"Zwiebeln", prices: ["8,50€", "10,00€"]},
-            {name: "P5 Quattro Stagioni", ingredients:"Schinken, Salami, Pilz, Artischocken", prices: ["9,50€", "11,00€"]},
-            {name: "P6 Tonno", ingredients:"Thunfisch", prices: ["9,50€", "11,00€"]},
-            {name: "P7 Puglese", ingredients:"Kapern, Sardellen", prices: ["9,50€", "11,00€"]},
-            {name: "P8 Sardellen", ingredients:"Sardellen", prices: ["8,50€", "10,00€"]},
-            {name: "P9 Gamberetti", ingredients:"Garnelen, Knoblauchöl", prices: ["10,50€", "12,00€"]},
-            {name: "P10 Frutti di Mare", ingredients:"Meeresfrüchte, Knoblauchöl", prices: ["11,00€", "12,00€"]},
-            {name: "P11 Rotat", ingredients:"Salami, Paprika, Champignons", prices: ["11,00€", "12,00€"]},
-            {name: "P12 Vulkano", ingredients:"Thunfisch, Paprika, Peperoni", prices: ["11,00€", "12,00€"]},
-            {name: "P13 Hawaii", ingredients:"Schinken, Ananas", prices: ["9,50€", "11,00€"]},
-            {name: "P14 Bombay", ingredients:"Hähnchenbrustfilet, Ananas", prices: ["11,00€", "12,00€"]},
-            {name: "P15 Spinaci", ingredients:"Spinat, Knoblauchöl", prices: ["9,50€", "11,00€"]},
-            {name: "P16 Broccoli", ingredients:"Brokkoli, Knoblauchöl", prices: ["9,50€", "11,00€"]},
-            {name: "P17 Paprika", ingredients:"Paprika", prices: ["9,50€", "11,00€"]},
-            {name: "P18 Vegetaria", ingredients:"Spinat, Broccoli, Paprika, Champignons, Knoblauchöl", prices: ["9,50€", "11,00€"]},
+            {name: "P1 Margherita",ingredients:"", prices: ["7,50€", "9,00€"]},
+            {name: "P2 Salami", ingredients:"Salami", prices: ["9,00€", "10,50€"]},
+            {name: "P3 Funghi", ingredients:"Champignons", prices: ["9,00€", "10,50€"]},
+            {name: "P4 Cipolla", ingredients:"Zwiebeln", prices: ["9,00€", "10,50€"]},
+            {name: "P5 Quattro Stagioni", ingredients:"Schinken, Salami, Pilz, Artischocken", prices: ["10,00€", "11,50€"]},
+            {name: "P6 Tonno", ingredients:"Thunfisch", prices: ["10,00€", "11,50€"]},
+            {name: "P7 Puglese", ingredients:"Kapern, Sardellen", prices: ["10,00€", "11,50€"]},
+            {name: "P8 Sardellen", ingredients:"Sardellen", prices: ["9,00€", "10,50€"]},
+            {name: "P9 Gamberetti", ingredients:"Garnelen, Knoblauchöl", prices: ["11,00€", "12,50€"]},
+            {name: "P10 Frutti di Mare", ingredients:"Meeresfrüchte, Knoblauchöl", prices: ["11,50€", "12,50€"]},
+            {name: "P11 Rotat", ingredients:"Salami, Paprika, Champignons", prices: ["9,00€", "12,50€"]},
+            {name: "P12 Vulkano", ingredients:"Thunfisch, Paprika, Peperoni", prices: ["11,50€", "12,50€"]},
+            {name: "P13 Hawaii", ingredients:"Schinken, Ananas", prices: ["10,00€", "11,50€"]},
+            {name: "P14 Bombay", ingredients:"Hähnchenbrustfilet, Ananas", prices: ["10,00€", "11,50€"]},
+            {name: "P15 Spinaci", ingredients:"Spinat, Knoblauchöl", prices: ["9,00€", "10,50€"]},
+            {name: "P16 Broccoli", ingredients:"Brokkoli, Knoblauchöl", prices: ["9,00€", "10,50€"]},
+            {name: "P17 Paprika", ingredients:"Paprika", prices: ["9,00€", "10,50€"]},
+            {name: "P18 Vegetaria", ingredients:"Spinat, Broccoli, Paprika, Champignons, Knoblauchöl", prices: ["11,50€", "14,00€"]},
             {name: "P19 Italia", ingredients:"Spinat, Zwiebeln, Paprika", prices: ["11,00€", "12,00€"]},
-            {name: "P20 Döner", ingredients:"Dönerfleisch, Zwiebeln", prices: ["11,00€", "12,00€"]},
-            {name: "P21 Sucuk", ingredients:"Sucuk", prices: ["11,00€", "12,00€"]},
-            {name: "P22 Bodrum", ingredients:"Dönerfleisch, Zwiebeln, Weißkäse, Peperoni", prices: ["11,00€", "12,00€"]},
-            {name: "P23 Chef", ingredients:"Dönerfleisch, Zwiebeln, Tzaziki, Hollandaise, Tomaten", prices: ["11,00€", "12,00€"]},
-            {name: "P24 Bolognese", ingredients:"Hackfleisch", prices: ["11,00€", "12,00€"]},
+            {name: "P20 Döner", ingredients:"Dönerfleisch, Zwiebeln", prices: ["11,50€", "13,00€"]},
+            {name: "P21 Sucuk", ingredients:"Sucuk", prices: ["12,00€", "13,50€"]},
+            {name: "P22 Bodrum", ingredients:"Dönerfleisch, Zwiebeln, Weißkäse, Peperoni", prices: ["12,50€", "13,50€"]},
+            {name: "P23 Chef", ingredients:"Dönerfleisch, Zwiebeln, Tzaziki, Hollandaise, Tomaten", prices: ["13,00€", "14,50€"]},
+            {name: "P24 Bolognese", ingredients:"Hackfleisch", prices: ["10,50€", "12,00€"]},
             {name: "P25 Calzone ⁵ ¹⁹", ingredients:"Schinken, Salami, Champignons, Oliven", prices: ["","12,00€"]}
         ]
     },
@@ -35,10 +35,10 @@ const menu = {
         sizes: ["8 Stück"],
         items: [
             {name: "ohne Füllung", ingredients:"", prices: ["5,00€"]},
-            {name: "Käse", ingredients:"Käse", prices: ["6,00€"]},
-            {name: "Salami", ingredients:"Käse, Salami", prices: ["7,00€"]},
-            {name: "Schinken", ingredients:"Käse, Schinken", prices: ["7,00€"]},
-            {name: "Spinat", ingredients:"Käse, Spinat", prices: ["7,00€"]},
+            {name: "Käse", ingredients:"Käse", prices: ["6,50€"]},
+            {name: "Salami", ingredients:"Käse, Salami", prices: ["7,50€"]},
+            {name: "Schinken", ingredients:"Käse, Schinken", prices: ["7,50€"]},
+            {name: "Spinat", ingredients:"Käse, Spinat", prices: ["7,50€"]},
             {name: "Thunfisch", ingredients:"Käse, Thunfisch", prices: ["7,50€"]},
             {name: "Döner", ingredients:"Käse, Dönerfleisch", prices: ["7,50€"]}
         ]
@@ -53,20 +53,20 @@ const menu = {
     ueberbackene: {
         title: "Überbackene ⁹ ¹⁴ ¹⁸ ²⁰",
         items: [
-            {name: "Lasagne", ingredients:"Käse, Bolognese, Sahne", prices: ["10,50€"]},
-            {name: "Makkaroni", ingredients:"Käse, Bolognese, Sahne, Schinken", prices: ["11,80€"]},
-            {name: "Spaghetti", ingredients:"Käse, Bolognese, Sahne", prices: ["11,80€"]},
-            {name: "Reis", ingredients:"Käse, Bolognese, Sahne", prices: ["10,00€"]},
-            {name: "Spaghetti mit Dönerfleisch", ingredients:"Käse, Bolognese, Sahne", prices: ["11,80€"]},
-            {name: "Makkaroni m. Dönerfleisch", ingredients:"Käse, Bolognese, Sahne", prices: ["11,80€"]},
+            {name: "Lasagne", ingredients:"Käse, Bolognese, Sahne", prices: ["11,50€"]},
+            {name: "Makkaroni", ingredients:"Käse, Bolognese, Sahne, Schinken", prices: ["12,00€"]},
+            {name: "Spaghetti", ingredients:"Käse, Bolognese, Sahne", prices: ["12,00€"]},
+            {name: "Reis", ingredients:"Käse, Bolognese, Sahne", prices: ["10,50€"]},
+            {name: "Spaghetti mit Dönerfleisch", ingredients:"Käse, Bolognese, Sahne", prices: ["13,80€"]},
+            {name: "Makkaroni m. Dönerfleisch", ingredients:"Käse, Bolognese, Sahne", prices: ["13,80€"]},
             {name: "Dönerfleisch", ingredients:"Käse, Tomatensauce, Dönerfleisch", prices: ["12,80€"]},
         ]
     },
     doener: {
     title: "Yaprak Döner Gerichte ⁹ ¹⁴ ¹⁸ ²⁰",
     items: [
-            { name: "Dönertasche mit hausgemachten Fladenbrot", prices: ["8,20€"] },
-            { name: "Jumbo Döner mit hausgemachten Fladenbrot", prices: ["14,00€"] },
+            { name: "Dönertasche mit hausgemachten Fladenbrot", prices: ["8,90€"] },
+            { name: "Jumbo Döner mit hausgemachten Fladenbrot", prices: ["14,50€"] },
             { name: "Portion Dönerfleisch", prices: ["11,00€"] },
             { name: "Döner Teller", prices: ["14,00€"] },
             { name: "Iskender", prices: ["14,00€"] },
@@ -79,51 +79,51 @@ const menu = {
         items: [
         { name: "Lahmacun (hausgemacht) mit Salat", prices: ["7,50€"] },
         { name: "Lahmacun (hausgemacht) mit Dönerfleisch und Salat", prices: ["9,50€"] },
-        { name: "Sucuk Tasche mit hausgemachten Fladenbrot", prices: ["9,50€"] },
-        { name: "Sucuk Dürüm mit hausgemachten Wrap", prices: ["10,00€"] },
-        { name: "Köftetasche mit hausgemachten Fladenbrot", prices: ["8,50€"] },
+        { name: "Sucuk Tasche mit hausgemachten Fladenbrot", prices: ["9,90€"] },
+        { name: "Sucuk Dürüm mit hausgemachten Wrap", prices: ["11,00€"] },
+        { name: "Köftetasche mit hausgemachten Fladenbrot", prices: ["8,90€"] },
         { name: "Köfte Dürüm mit hausgemachten Wrap", prices: ["9,50€"] },
-        { name: "Köfteteller mit zwei Beilagen", prices: ["13,50€"] }
+        { name: "Köfteteller", prices: ["14,00€"] }
         ]
     },
     burger: {
         title: "Burger ³ ⁶ ¹⁶",
         items: [
-        { name: "Hamburger hausgemachtes Petty 100g", prices: ["6,00€"] },
-        { name: "Cheeseburger hausgemachtes Petty 100g", prices: ["6,50€"] },
-        { name: "Chickenburger", prices: ["6,00€"] }
+        { name: "Hamburger hausgemachtes Petty 100g", prices: ["6,50€"] },
+        { name: "Cheeseburger hausgemachtes Petty 100g", prices: ["6,80€"] },
+        { name: "Chickenburger", prices: ["6,50€"] }
         ]
     },
     chicken: {
         title: "Chicken Wings & Nuggets",
         items: [
-        { name: "Chicken Wings (hausgemacht) 6er", prices: ["8,00€"] },
-        { name: "Chicken Wings (hausgemacht) 12er", prices: ["15,00€"] },
-        { name: "Chicken Nuggets 6er", prices: ["5,50€"] },
-        { name: "Chicken Nuggets 9er", prices: ["6,50€"] }
+        { name: "Chicken Wings (hausgemacht) 6er", prices: ["8,80€"] },
+        { name: "Chicken Wings (hausgemacht) 12er", prices: ["15,80€"] },
+        { name: "Chicken Nuggets 6er", prices: ["5,80€"] },
+        { name: "Chicken Nuggets 9er", prices: ["6,80€"] }
         ]
     },
     wurst: {
         title: "Wurst Gerichte ³ ⁶ ¹⁶",
         items: [
-        { name: "Bratwurst Klassik", prices: ["3,40€"] },
-        { name: "Currywurst", prices: ["4,00€"] },
-        { name: "Jägerwurst", prices: ["4,00€"] },
-        { name: "Bratwurst in Ungarische Art", prices: ["4,00€"] }
+        { name: "Bratwurst Klassik", prices: ["3,50€"] },
+        { name: "Currywurst", prices: ["4,20€"] },
+        { name: "Jägerwurst", prices: ["4,20€"] },
+        { name: "Bratwurst in Ungarische Art", prices: ["4,20€"] }
         ]
     },
     schnitzel: {
         title: "Schnitzel Gerichte ⁹ ¹¹ ¹⁴ ¹⁷",
         items: [
-        { name: "Schnitzel", prices: ["8,00€"] },
-        { name: "Jägerschnitzel", prices: ["9,00€"] },
-        { name: "Schnitzel in Ungarische Art", prices: ["9,00€"] },
+        { name: "Schnitzel", prices: ["8,20€"] },
+        { name: "Jägerschnitzel", prices: ["9,20€"] },
+        { name: "Schnitzel in Ungarische Art", prices: ["9,20€"] },
         ]
     },
     falafel: {
         title: "Falafel Gerichte",
         items: [
-        { name: "Falafeltasche mit hausgemachten Fladenbrot", prices: ["8,20€"] },
+        { name: "Falafeltasche mit hausgemachten Fladenbrot", prices: ["8,90€"] },
         { name: "Falafel Teller", prices: ["14,00€"] },
         { name: "Falafel Dürüm mit hausgemachten Wrap", prices: ["9,50€"] }
         ]
@@ -132,12 +132,12 @@ const menu = {
         title: "Vegetarische Gerichte ⁹ ¹⁴",
         items: [
         { name: "Salattasche mit hausgemachten Fladenbrot", prices: ["7,50€"] },
-        { name: "Salat Dürüm mit hausgemachten Wrap", prices: ["7,50€"] },
+        { name: "Salat Dürüm mit hausgemachten Wrap", prices: ["8,50€"] },
         { name: "Pommes Tasche mit hausgemachten Fladenbrot", prices: ["8,00€"] },
-        { name: "Pommes klein", prices: ["3,40€"] },
-        { name: "Pommes groß", prices: ["4,40€"] },
-        { name: "Kroketten", prices: ["4,00€"] },
-        { name: "Bambi Scheibe", prices: ["3,00€"] }
+        { name: "Pommes klein", prices: ["3,60€"] },
+        { name: "Pommes groß", prices: ["4,60€"] },
+        { name: "Kroketten", prices: ["4,20€"] },
+        { name: "Bambi Scheibe", prices: ["3,20€"] }
         ]
     },
     salate: {
@@ -151,9 +151,9 @@ const menu = {
     saucen: {
         title: "SAUCEN",
         items: [
-        { name: "Mayonnaise", prices: ["0,60€"] },
-        { name: "Ketchup", prices: ["0,60€"] },
-        { name: "Kräuterbutter", prices: ["2,00€"] },
+        { name: "Mayonnaise", prices: ["0,70€"] },
+        { name: "Ketchup", prices: ["0,70€"] },
+        { name: "Kräuterbutter", prices: ["1,00€"] },
         { name: "Tzatziki", prices: ["2,00€"] },
         { name: "Joppie Souce", prices: ["2,00€"] },
         { name: "Jägersouce oder Sauce nach ungarischer Art", prices: ["2,00€"] },
@@ -167,7 +167,7 @@ const menu = {
         { name: "0,33l Beer", prices: ["3,00€"] },
         { name: "0,50l Softdrink", prices: ["3,00€"] },
         { name: "1,00l Softdrink", prices: ["3,50€"] },
-        { name: "0,25l Ayran", prices: ["2,20€"] }
+        { name: "0,25l Ayran", prices: ["2,30€"] }
         ]
     },
     allergene: {
