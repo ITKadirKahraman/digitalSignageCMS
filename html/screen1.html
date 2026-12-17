@@ -28,12 +28,21 @@
             <div id="pizzastange"></div>
             <div id="ueberbacken"></div>
         </div>
-        <!-- Echte MP4-Datei (mindestens 16x16px groß, sichtbar im Eck, aber fast transparent) -->
-        <video id="keepAwakeVideo" loop playsinline preload="auto"
-            style="position:fixed; bottom:0; right:0; width:16px; height:16px; opacity:0.05; z-index:9999; pointer-events:none;">
-        <source src="keepawake.mp4" type="video/mp4">
-        </video>
     </main>
+    <!-- Bindet NoSleep.js direkt ein (enthält bereits ein echtes H.264-MP4-Video) -->
+    <script src="https://unpkg.com"></script>
+    <script>
+        const noSleep = new NoSleep();
+        function activateNoSleep() {
+            if (!noSleep.isEnabled) {
+            noSleep.enable();
+            }
+        }
+        // Aktiviert den Schutz sofort beim ersten Tastendruck / Klick mit der Fernbedienung
+        document.addEventListener('click', activateNoSleep, false);
+        document.addEventListener('keydown', activateNoSleep, false);
+        document.addEventListener('touchstart', activateNoSleep, false);
+    </script>
     <script src="../js/menu.js"></script>
     <script src="../js/images.js"></script>
     <script src="../js/templates.js"></script>
