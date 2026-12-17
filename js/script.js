@@ -68,21 +68,28 @@ function renderOtherSectionImages() {
     container.innerHTML = content;
 }
 
-const canvas = document.getElementById('keepAwakeCanvas');
-const ctx = canvas.getContext('2d');
 const video = document.getElementById('keepAwakeVideo');
+let wakeLock = null;
 
-// Zeichnet minimal abwechselnde Pixel, damit der Video-Stream aktiv bleibt
-let toggle = false;
-setInterval(() => {
-    ctx.fillStyle = toggle ? '#000000' : '#010101';
-    ctx.fillRect(0, 0, 2, 2);
-    toggle = !toggle;
-}, 1000);
+async function enableKeepAwake() {
+// 1. Offizielle Browser Wake-Lock API anfordern
+if ('wakeLock' in navigator) {
+    try {
+    wakeLock = await navigator.wakeLock.request('screen');
+    } catch (err) {}
+}
 
-// Verbindet den Canvas-Stream als echtes Video
-video.srcObject = canvas.captureStream(1);
+// 2. Echtes MP4-Video starten (mit sehr geringer Lautstärke statt hartem 'muted')
+video.muted = false;
+video.volume = 0.001; 
 video.play().catch(() => {
-    // Falls Silk einen ersten Klick verlangt, startet es beim ersten Tastendruck
-    document.addEventListener('click', () => video.play(), { once: true });
+    // Fallback, falls Silk Ton ohne Klick blockiert
+    video.muted = true;
+    video.play();
 });
+}
+
+// Startet beim Laden und reaktiviert sich nach jedem Klick/Tastendruck
+window.addEventListener('load', enableKeepAwake);
+document.addEventListener('click', enableKeepAwake);
+document.addEventListener('keydown', enableKeepAwake);

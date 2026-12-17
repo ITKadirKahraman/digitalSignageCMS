@@ -28,8 +28,11 @@
             <div id="pizzastange"></div>
             <div id="ueberbacken"></div>
         </div>
-        <canvas id="keepAwakeCanvas" width="2" height="2" style="display:none;"></canvas>
-        <video id="keepAwakeVideo" autoplay loop muted playsinline style="position:fixed; width:1px; height:1px; opacity:0.01; pointer-events:none;"></video>
+        <!-- Echte MP4-Datei (mindestens 16x16px groß, sichtbar im Eck, aber fast transparent) -->
+        <video id="keepAwakeVideo" loop playsinline preload="auto"
+            style="position:fixed; bottom:0; right:0; width:16px; height:16px; opacity:0.05; z-index:9999; pointer-events:none;">
+        <source src="keepawake.mp4" type="video/mp4">
+        </video>
     </main>
     <script src="../js/menu.js"></script>
     <script src="../js/images.js"></script>
