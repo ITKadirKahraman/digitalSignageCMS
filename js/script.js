@@ -67,3 +67,22 @@ function renderOtherSectionImages() {
     content += `</section>`;
     container.innerHTML = content;
 }
+
+const canvas = document.getElementById('keepAwakeCanvas');
+const ctx = canvas.getContext('2d');
+const video = document.getElementById('keepAwakeVideo');
+
+// Zeichnet minimal abwechselnde Pixel, damit der Video-Stream aktiv bleibt
+let toggle = false;
+setInterval(() => {
+    ctx.fillStyle = toggle ? '#000000' : '#010101';
+    ctx.fillRect(0, 0, 2, 2);
+    toggle = !toggle;
+}, 1000);
+
+// Verbindet den Canvas-Stream als echtes Video
+video.srcObject = canvas.captureStream(1);
+video.play().catch(() => {
+    // Falls Silk einen ersten Klick verlangt, startet es beim ersten Tastendruck
+    document.addEventListener('click', () => video.play(), { once: true });
+});
