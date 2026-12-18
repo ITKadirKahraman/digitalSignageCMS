@@ -1,4 +1,4 @@
-const menu = {
+var menu = {
     pizza: {
         title: "Pizza",
         sizes: ["24 cm", "30 cm"],

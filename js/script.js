@@ -68,28 +68,19 @@ function renderOtherSectionImages() {
     container.innerHTML = content;
 }
 
-const video = document.getElementById('keepAwakeVideo');
+const video = document.getElementById("keepAwakeVideo");
 let wakeLock = null;
 
 async function enableKeepAwake() {
-// 1. Offizielle Browser Wake-Lock API anfordern
-if ('wakeLock' in navigator) {
-    try {
-    wakeLock = await navigator.wakeLock.request('screen');
-    } catch (err) {}
+    if ("wakeLock" in navigator) {
+        try { wakeLock = await navigator.wakeLock.request("screen"); } catch (err) {}
+    }
+    if (video) video.play().catch(() => {});
 }
 
-// 2. Echtes MP4-Video starten (mit sehr geringer Lautstärke statt hartem 'muted')
-video.muted = false;
-video.volume = 0.001; 
-video.play().catch(() => {
-    // Fallback, falls Silk Ton ohne Klick blockiert
-    video.muted = true;
-    video.play();
+window.addEventListener("load", enableKeepAwake);
+document.addEventListener("click", enableKeepAwake);
+document.addEventListener("keydown", enableKeepAwake);
+document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible") enableKeepAwake();
 });
-}
-
-// Startet beim Laden und reaktiviert sich nach jedem Klick/Tastendruck
-window.addEventListener('load', enableKeepAwake);
-document.addEventListener('click', enableKeepAwake);
-document.addEventListener('keydown', enableKeepAwake);

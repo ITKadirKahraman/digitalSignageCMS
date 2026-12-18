@@ -29,21 +29,9 @@
             <div id="ueberbacken"></div>
         </div>
     </main>
-    <script src="https://unpkg.com"></script>
-
-    <button id="startBtn" style="position:fixed; top:20px; left:20px; z-index:99999; padding:15px 25px; font-size:20px; background:#e50914; color:#fff; border:none; border-radius:8px; cursor:pointer;">
-    Dauerbetrieb aktivieren (OK drücken)
-    </button>
-
-    <script>
-    const noSleep = new NoSleep();
-    const btn = document.getElementById('startBtn');
-
-    btn.addEventListener('click', function() {
-        noSleep.enable();
-        btn.style.display = 'none'; // Button verschwindet nach dem Aktivieren
-    });
-    </script>
+    <video id="keepAwakeVideo" src="../assets/keepawake.mp4" loop muted playsinline autoplay
+       style="position:fixed; width:2px; height:2px; opacity:0.01; pointer-events:none;">
+    </video>
     <script src="../js/menu.js"></script>
     <script src="../js/images.js"></script>
     <script src="../js/templates.js"></script>
