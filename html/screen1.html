@@ -29,19 +29,20 @@
             <div id="ueberbacken"></div>
         </div>
     </main>
-    <!-- Bindet NoSleep.js direkt ein (enthält bereits ein echtes H.264-MP4-Video) -->
     <script src="https://unpkg.com"></script>
+
+    <button id="startBtn" style="position:fixed; top:20px; left:20px; z-index:99999; padding:15px 25px; font-size:20px; background:#e50914; color:#fff; border:none; border-radius:8px; cursor:pointer;">
+    Dauerbetrieb aktivieren (OK drücken)
+    </button>
+
     <script>
-        const noSleep = new NoSleep();
-        function activateNoSleep() {
-            if (!noSleep.isEnabled) {
-            noSleep.enable();
-            }
-        }
-        // Aktiviert den Schutz sofort beim ersten Tastendruck / Klick mit der Fernbedienung
-        document.addEventListener('click', activateNoSleep, false);
-        document.addEventListener('keydown', activateNoSleep, false);
-        document.addEventListener('touchstart', activateNoSleep, false);
+    const noSleep = new NoSleep();
+    const btn = document.getElementById('startBtn');
+
+    btn.addEventListener('click', function() {
+        noSleep.enable();
+        btn.style.display = 'none'; // Button verschwindet nach dem Aktivieren
+    });
     </script>
     <script src="../js/menu.js"></script>
     <script src="../js/images.js"></script>
