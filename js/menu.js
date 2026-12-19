@@ -20,7 +20,7 @@ var menu = {
             {name: "P15 Spinaci", ingredients:"Spinat, Knoblauchöl", prices: ["9,00€", "10,50€"]},
             {name: "P16 Broccoli", ingredients:"Brokkoli, Knoblauchöl", prices: ["9,00€", "10,50€"]},
             {name: "P17 Paprika", ingredients:"Paprika", prices: ["9,00€", "10,50€"]},
-            {name: "P18 Vegetaria", ingredients:"Spinat, Broccoli, Paprika, Champignons, Knoblauchöl", prices: ["11,50€", "14,00€"]},
+            {name: "P18 Vegetaria", ingredients:"Spinat, Broccoli, Paprika, Champ., Knoblauchöl", prices: ["11,50€", "14,00€"]},
             {name: "P19 Italia", ingredients:"Spinat, Zwiebeln, Paprika", prices: ["11,00€", "12,00€"]},
             {name: "P20 Döner", ingredients:"Dönerfleisch, Zwiebeln", prices: ["11,50€", "13,00€"]},
             {name: "P21 Sucuk", ingredients:"Sucuk", prices: ["12,00€", "13,50€"]},
@@ -65,7 +65,7 @@ var menu = {
     doener: {
     title: "Yaprak Döner Gerichte ⁹ ¹⁴ ¹⁸ ²⁰",
     items: [
-            { name: "Dönertasche mit hausgemachten Fladenbrot", prices: ["8,90€"] },
+            { name: "Dönertasche mit hausgemachten Fladenbrot", prices: ["9,00€"] },
             { name: "Jumbo Döner mit hausgemachten Fladenbrot", prices: ["14,50€"] },
             { name: "Portion Dönerfleisch", prices: ["11,00€"] },
             { name: "Döner Teller", prices: ["14,00€"] },
@@ -78,7 +78,7 @@ var menu = {
         title: "Türkische Spezialitäten ⁹ ¹⁴",
         items: [
         { name: "Lahmacun (hausgemacht) mit Salat", prices: ["7,50€"] },
-        { name: "Lahmacun (hausgemacht) mit Dönerfleisch und Salat", prices: ["9,50€"] },
+        { name: "Lahmacun (hausgemacht) mit Dönerfleisch u. Salat", prices: ["9,50€"] },
         { name: "Sucuk Tasche mit hausgemachten Fladenbrot", prices: ["9,90€"] },
         { name: "Sucuk Dürüm mit hausgemachten Wrap", prices: ["11,00€"] },
         { name: "Köftetasche mit hausgemachten Fladenbrot", prices: ["8,90€"] },
