@@ -69,7 +69,7 @@ var menu = {
         title: "Überbackene Champignons 5.stk",
         items: [
             {name: "Champignons", ingredients:"Käse, Champignons", prices: ["5,00€"]},
-            {name: "Champignons u. Beilage", ingredients:"Käse, Champignons, eine Beilage", prices: ["6,50€"]},
+            {name: "Champignons u. Beilage", ingredients:"Käse, Champignons, Beilage", prices: ["6,50€"]},
         ]
     },
     doener: {
