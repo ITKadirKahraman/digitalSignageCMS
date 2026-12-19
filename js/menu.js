@@ -65,6 +65,13 @@ var menu = {
             {name: "Dönerfleisch", ingredients:"Käse, Tomatensauce, Dönerfleisch", prices: ["12,80€"]},
         ]
     },
+    champignons: {
+        title: "Überbackene Champignons 5.stk",
+        items: [
+            {name: "Champignons", ingredients:"Käse, Champignons", prices: ["5,00€"]},
+            {name: "Champignons u. Beilage", ingredients:"Käse, Champignons, eine Beilage", prices: ["6,50€"]},
+        ]
+    },
     doener: {
     title: "Yaprak Döner Gerichte ⁹ ¹⁴ ¹⁸ ²⁰",
     items: [

@@ -98,6 +98,28 @@ function getUeberbackene(category) {
     `;
 }
 
+function getChampignons(category) {
+    const ueberbackene = document.getElementById("champignons");
+    ueberbackene.innerHTML = `
+        <section class="ueberbackeneCategory">
+            <div class="header">
+                <h1 class="category__title">${category.title}</h1>
+            </div>
+            <ul class="category__items">
+                ${category.items.map(item => `
+                    <li class="category__item">
+                        <span>${item.name}</span>
+                        <span class="ingredients">${item.ingredients}</span>
+                        <div class="category__item__prices">
+                            <span>${item.prices[0]}</span>
+                        </div>
+                    </li>
+                `).join("")}
+            </ul>
+        </section>
+    `;
+}
+
 function getPizzaImages(image) {
     return `
         <img

@@ -15,6 +15,7 @@ function renderScreen1() {
     getPizzabroetchen(menu.pizzabroetchen);
     getPizzastange(menu.pizzastange);
     getUeberbackene(menu.ueberbackene);
+    getChampignons(menu.champignons);
     renderPizzaSectionImages();
 }
 
